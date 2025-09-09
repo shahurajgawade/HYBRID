@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sunbeam Registration Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <table align="center" cellpadding="5">
+        <tr>
+            <td colspan="2" align="center">
+                <img src="sunbeam2.png" alt="Sunbeam Logo" height="80">
+                
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" align="center">
+                <h2>Sunbeam Registration Form</h2>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/02q9aAVv1NI?si=DIUj-jydsmKbNHzU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </td>
+            <td>
+                <form>
+                    <table>
+                        <tr>
+                            <td align="right"><b>Name:</b></td>
+                            <td><input type="text" name="name" required></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><b>BirthDate:</b></td>
+                            <td><input type="date" name="bdate" required></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><b>Email:</b></td>
+                            <td><input type="email" name="email" required></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><b>Password:</b></td>
+                            <td><input type="password" name="password" required></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><b>Address:</b></td>
+                            <td>
+                                <textarea name="address" rows="3" cols="30" required>
+                           Sunbeam Institute of IT
+                            'Anuda Chambers', 203
+                            Shaniwar Peth, Near
+                             Gujar Hospital, Karad-
+                            415110 (Maharashtra)
+                                </textarea>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right"><b>Gender:</b></td>
+                            <td>
+                                <input type="radio" name="gender" value="male" required> Male
+                                <input type="radio" name="gender" value="female"> Female
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right"><b>Upload Photo:</b></td>
+                            <td><input type="file" name="photo"></td>
+                        </tr>
+                        <tr>
+                            <td align="right"><b>Select your Course:</b></td>
+                            <td>
+                                <select name="course" required>
+                                    <option value="">Select course</option>
+                                    <option value="java">Java</option>
+                                    <option value="cpp">CPP</option>
+                                    <option value="os">OS</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="right"><b>Skill Set:</b></td>
+                            <td>
+                                <input type="checkbox" name="skill" value="java"> Java
+                                <input type="checkbox" name="skill" value="cpp"> CPP
+                                <input type="checkbox" name="skill" value="os"> OS
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="2" align="center">
+                                <input type="submit" value="Register">
+                                <input type="reset" value="Clear">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
